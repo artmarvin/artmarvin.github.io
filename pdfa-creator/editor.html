@@ -6,19 +6,65 @@
     <title>Editor — pdfa-creator</title>
     <meta name="description" content="Editor PDF/A gratuito nel browser: impagina testo, forme e immagini ed esporta PDF/A-2b valido. Niente upload." />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/editor-C0L3D8ez.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/ads-DU0uOVq-.js">
-    <link rel="stylesheet" crossorigin href="./assets/editor-C9SneKVC.css">
+    <script type="module" crossorigin src="./assets/editor-Duni1ToJ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="stylesheet" crossorigin href="./assets/editor-CXPkc8hd.css">
   </head>
   <body>
+    <!-- Set di icone: disegnate una volta e richiamate con <use>. Nessuna libreria esterna. -->
+    <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <g id="i-select"><path d="M5 2.5l6.6 16.2 2.4-6.6 6.6-2.4z" fill="currentColor" stroke="none"/></g>
+        <g id="i-text"><path d="M5 6.5V5h14v1.5M12 5v14M9 19h6"/></g>
+        <g id="i-rect"><rect x="3.5" y="6" width="17" height="12" rx="1.5"/></g>
+        <g id="i-ellipse"><ellipse cx="12" cy="12" rx="8.5" ry="6.5"/></g>
+        <g id="i-line"><path d="M5 19L19 5"/></g>
+        <g id="i-pencil"><path d="M5 19l1-5L16 4l4 4-10 10zM13 7l4 4"/></g>
+        <g id="i-pen"><path d="M5 19l3-10 9-4 2 2-4 9-10 3zm0 0 6-6"/><circle cx="12" cy="12" r="1"/></g>
+        <g id="i-image"><rect x="3.5" y="5" width="17" height="14" rx="1.5"/><circle cx="8.5" cy="9.5" r="1.4"/><path d="M4 16.5l4.5-4.5 3 3 3.5-4 5 5.5"/></g>
+        <g id="i-undo"><path d="M4 9h10a5 5 0 0 1 0 10h-4"/><path d="M8 5 4 9l4 4"/></g>
+        <g id="i-redo"><path d="M20 9H10a5 5 0 0 0 0 10h4"/><path d="M16 5l4 4-4 4"/></g>
+        <g id="i-minus"><path d="M5 12h14"/></g>
+        <g id="i-plus"><path d="M12 5v14M5 12h14"/></g>
+        <g id="i-new"><path d="M6.5 3h7l4 4v14h-11z"/><path d="M13.5 3v4h4"/></g>
+        <g id="i-open"><path d="M3 7.5h6l2 2h10v10H3z"/></g>
+        <g id="i-pdf"><path d="M6.5 3h7l4 4v14h-11z"/><path d="M13.5 3v4h4"/><path d="M9 17.5v-4h1.4a1.3 1.3 0 0 1 0 2.6H9M14 13.5h1.2a2 2 0 0 1 0 4H14v-4"/></g>
+        <g id="i-save"><path d="M12 3.5v10M8 10l4 4 4-4M5 19.5h14"/></g>
+        <g id="i-export"><path d="M12 3.5v10M8 10l4 4 4-4M5 19.5h14"/></g>
+        <g id="i-shield"><path d="M12 3l7 2.8v6c0 4-2.9 7.1-7 9-4.1-1.9-7-5-7-9v-6z"/><path d="M9 11.8l2.1 2.1 4-4"/></g>
+        <g id="i-copy"><rect x="8.5" y="8.5" width="11" height="11" rx="1.5"/><path d="M4.5 15.5v-11h11"/></g>
+        <g id="i-up"><path d="M12 20V5.5M7.5 10 12 5.5 16.5 10"/></g>
+        <g id="i-down"><path d="M12 4v14.5M7.5 14l4.5 4.5 4.5-4.5"/></g>
+        <g id="i-front"><path d="M12 20V5.5M7.5 10 12 5.5 16.5 10"/><path d="M5 2.8h14"/></g>
+        <g id="i-back"><path d="M12 4v14.5M7.5 14l4.5 4.5 4.5-4.5"/><path d="M5 21.2h14"/></g>
+        <g id="i-trash"><path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13.5h9l1-13.5"/></g>
+        <g id="i-x"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></g>
+        <g id="i-align-left"><path d="M4 6h16M4 12h10M4 18h13"/></g>
+        <g id="i-align-center"><path d="M4 6h16M7 12h10M6 18h12"/></g>
+        <g id="i-align-right"><path d="M4 6h16M10 12h10M7 18h13"/></g>
+        <g id="i-align-justify"><path d="M4 6h16M4 11h16M4 16h16M4 21h10"/></g>
+        <g id="i-page-left"><path d="M3.5 3v18"/><rect x="7.5" y="7" width="12" height="10" rx="1"/></g>
+        <g id="i-page-hcenter"><path d="M12 3v18"/><rect x="4.5" y="7" width="15" height="10" rx="1"/></g>
+        <g id="i-page-right"><path d="M20.5 3v18"/><rect x="4.5" y="7" width="12" height="10" rx="1"/></g>
+        <g id="i-page-top"><path d="M3 3.5h18"/><rect x="7" y="7.5" width="10" height="12" rx="1"/></g>
+        <g id="i-page-vcenter"><path d="M3 12h18"/><rect x="7" y="4.5" width="10" height="15" rx="1"/></g>
+        <g id="i-page-bottom"><path d="M3 20.5h18"/><rect x="7" y="4.5" width="10" height="12" rx="1"/></g>
+        <g id="i-eye"><path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.6"/></g>
+        <g id="i-eye-off"><path d="M3 3l18 18"/><path d="M10.6 6.2A9.8 9.8 0 0 1 12 6c6 0 9.5 6 9.5 6a17.6 17.6 0 0 1-3.3 4M6.6 7.9A17.4 17.4 0 0 0 2.5 12S6 18 12 18a9.9 9.9 0 0 0 4.2-.9"/></g>
+        <g id="i-lock"><rect x="5.5" y="11" width="13" height="9.5" rx="1.6"/><path d="M9 11V8a3 3 0 0 1 6 0v3"/></g>
+        <g id="i-unlock"><rect x="5.5" y="11" width="13" height="9.5" rx="1.6"/><path d="M9 11V8a3 3 0 0 1 6 0"/></g>
+      </defs>
+    </svg>
+
     <header class="topbar">
-      <a class="brand" href="./" title="Pagina iniziale">pdfa<span>·</span>creator</a>
+      <a class="brand" href="./" title="Pagina iniziale"><span class="brand-mark">p</span>pdfa<span>·</span>creator</a>
       <div class="group">
-        <button id="undo" class="icon" title="Annulla (Ctrl+Z)" disabled>↶</button>
-        <button id="redo" class="icon" title="Ripeti (Ctrl+Shift+Z)" disabled>↷</button>
+        <button id="undo" class="icon" title="Annulla (Ctrl+Z)" disabled><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-undo"/></svg></button>
+        <button id="redo" class="icon" title="Ripeti (Ctrl+Shift+Z)" disabled><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-redo"/></svg></button>
       </div>
+      <span class="tb-sep"></span>
       <div class="group">
-        <button id="zoom-out" class="icon" title="Riduci">−</button>
+        <button id="zoom-out" class="icon" title="Riduci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-minus"/></svg></button>
         <select id="zoom" title="Zoom">
           <option value="fit">Adatta</option>
           <option value="0.5">50%</option>
@@ -27,8 +73,9 @@
           <option value="1.5">150%</option>
           <option value="2">200%</option>
         </select>
-        <button id="zoom-in" class="icon" title="Ingrandisci">+</button>
+        <button id="zoom-in" class="icon" title="Ingrandisci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></button>
       </div>
+      <span class="tb-sep"></span>
       <label class="field">
         Formato
         <select id="pagesize">
@@ -37,113 +84,173 @@
           <option value="Letter">Letter</option>
         </select>
       </label>
-      <label class="field check" title="Mostra i margini e aggancia gli oggetti a bordi, margini e centro">
+      <label class="field check" title="Mostra i margini e aggancia a bordi, margini, centri e altri oggetti">
         <input type="checkbox" id="guides" checked /> Guide
       </label>
       <div class="spacer"></div>
-      <button id="new-doc" class="ghost">Nuovo</button>
-      <button id="open-json" class="ghost">Apri</button>
-      <button id="save-json" class="ghost">Salva</button>
-      <button id="export-pdf">Esporta PDF</button>
-      <button id="export-pdfa" class="primary">Esporta PDF/A</button>
+      <label class="field" for="theme">Tema
+        <select id="theme">
+          <option value="system">Sistema</option>
+          <option value="light">Chiaro</option>
+          <option value="dark">Scuro</option>
+        </select>
+      </label>
+      <div class="group">
+        <button id="new-doc" class="ghost"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-new"/></svg> Nuovo</button>
+        <button id="open-json" class="ghost"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-open"/></svg> Apri progetto</button>
+        <button id="open-pdf" class="ghost" title="Apri un PDF esistente e aggiungici testo (originale intatto)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pdf"/></svg> Apri PDF</button>
+        <button id="save-json" class="ghost"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-save"/></svg> Salva</button>
+      </div>
+      <span class="tb-sep"></span>
+      <div class="group">
+        <button id="export-pdf"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-export"/></svg> Esporta PDF</button>
+        <button id="export-pdfa" class="primary"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg> Esporta PDF/A</button>
+      </div>
     </header>
 
     <div class="app">
-      <aside class="toolbar">
-        <button data-tool="select" class="tool active" title="Seleziona (V)">↖</button>
-        <button data-tool="text" class="tool" title="Testo (T)">T</button>
-        <button data-tool="rect" class="tool" title="Rettangolo (R)">▭</button>
-        <button data-tool="ellipse" class="tool" title="Ellisse (E)">◯</button>
-        <button data-tool="line" class="tool" title="Linea (L)">╱</button>
-        <button data-tool="image" class="tool" title="Immagine (I)">▣</button>
+      <aside class="toolbar" aria-label="Strumenti">
+        <button data-tool="select" class="tool active" title="Seleziona (V)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-select"/></svg></button>
+        <button data-tool="text" class="tool" title="Testo (T)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-text"/></svg></button>
+        <span class="tool-sep"></span>
+        <button data-tool="rect" class="tool" title="Rettangolo (R)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rect"/></svg></button>
+        <button data-tool="ellipse" class="tool" title="Ellisse (E)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ellipse"/></svg></button>
+        <button data-tool="line" class="tool" title="Linea (L)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-line"/></svg></button>
+        <button data-tool="pencil" class="tool" title="Matita (P)" aria-label="Matita"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pencil"/></svg></button>
+        <button data-tool="pen" class="tool" title="Penna Bézier (B)" aria-label="Penna Bézier"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pen"/></svg></button>
+        <span class="tool-sep"></span>
+        <button data-tool="image" class="tool" title="Immagine (I)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"/></svg></button>
       </aside>
 
       <aside class="pages">
         <div class="panel-title">Pagine</div>
         <div id="page-list"></div>
-        <div class="page-actions">
-          <button id="page-add" title="Aggiungi pagina dopo questa">+ Pagina</button>
-          <button id="page-dup" class="icon" title="Duplica pagina">⧉</button>
-          <button id="page-up" class="icon" title="Sposta su">↑</button>
-          <button id="page-down" class="icon" title="Sposta giù">↓</button>
-          <button id="page-del" class="icon danger" title="Elimina pagina">✕</button>
+        <div class="page-actions" role="group" aria-label="Rotazione pagina corrente">
+          <button id="page-rotate-left" class="icon" title="Ruota pagina a sinistra di 90°" aria-label="Ruota pagina a sinistra di 90°"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.8 9.5A8 8 0 1 1 5 17"/></svg></button>
+          <button id="page-rotate-right" class="icon" title="Ruota pagina a destra di 90°" aria-label="Ruota pagina a destra di 90°"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4v6h-6m5.2-.5A8 8 0 1 0 19 17"/></svg></button>
+        </div>
+        <div class="page-actions" id="page-structure">
+          <button id="page-add" title="Aggiungi pagina dopo questa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg> Pagina</button>
+          <button id="page-dup" class="icon" title="Duplica pagina"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg></button>
+          <button id="page-up" class="icon" title="Sposta su"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></button>
+          <button id="page-down" class="icon" title="Sposta giù"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg></button>
+          <button id="page-del" class="icon danger" title="Elimina pagina"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg></button>
         </div>
       </aside>
 
       <main id="canvas-wrap">
-        <div id="canvas-pad"><canvas id="c"></canvas></div>
+        <div id="canvas-pad"><div id="sheet">
+          <span class="ruler-unit" aria-hidden="true">mm</span>
+          <div id="ruler-x" class="ruler" title="Trascina verso la pagina per creare una guida verticale"></div>
+          <div id="ruler-y" class="ruler" title="Trascina verso la pagina per creare una guida orizzontale"></div>
+          <canvas id="c"></canvas>
+        </div></div>
       </main>
 
       <aside class="side">
         <section>
           <div class="panel-title">Proprietà</div>
-          <div id="props-empty" class="muted">Seleziona un oggetto.</div>
+          <div id="props-empty" class="muted">Seleziona un oggetto per modificarne le proprietà.</div>
           <div id="props-multi" class="muted" hidden></div>
           <div id="props" hidden>
+            <div class="panel-sub">Posizione e dimensioni</div>
             <div class="grid4">
               <label>X <input type="number" step="0.5" data-prop="x" /></label>
               <label>Y <input type="number" step="0.5" data-prop="y" /></label>
               <label>L <input type="number" step="0.5" min="1" data-prop="w" /></label>
               <label>A <input type="number" step="0.5" min="1" data-prop="h" /></label>
             </div>
-            <div class="unit">misure in mm</div>
             <div class="grid2">
               <label>Rotazione° <input type="number" step="1" data-prop="angle" /></label>
-              <label>Opacità % <input type="number" step="5" min="0" max="100" data-prop="opacity" /></label>
+              <label data-for="radius" hidden>Raggio mm <input type="number" step="0.5" min="0" data-prop="rx" /></label>
             </div>
-            <div class="row" data-for="shape">
-              <label class="color">Riemp. <input type="color" data-prop="fill" /></label>
-              <label class="check"><input type="checkbox" data-prop="nofill" /> nessuno</label>
-            </div>
-            <div class="row" data-for="stroke">
-              <label class="color">Bordo <input type="color" data-prop="stroke" /></label>
-              <label>spess. <input type="number" step="0.5" min="0" data-prop="strokeWidth" class="short" /></label>
-            </div>
-            <div data-for="text">
+            <div class="unit">posizione e dimensioni in millimetri</div>
+            <label class="slider">Opacità <input type="range" min="0" max="100" step="1" data-prop="opacity" /><output id="opacity-out">100%</output></label>
+
+            <div data-for="shape">
+              <div class="panel-sub">Riempimento</div>
               <div class="row">
-                <select data-prop="fontFamily">
-                  <option>Lato</option>
-                  <option>PT Serif</option>
-                  <option>PT Mono</option>
-                </select>
-                <label><input type="number" step="0.5" min="4" data-prop="fontSize" class="short" /> pt</label>
+                <label class="color">Colore <input type="color" data-prop="fill" /></label>
+                <label class="check"><input type="checkbox" data-prop="nofill" /> nessuno</label>
               </div>
+              <div class="swatches" data-swatches="fill"></div>
+            </div>
+
+            <div data-for="stroke">
+              <div class="panel-sub">Bordo</div>
               <div class="row">
+                <label class="color">Colore <input type="color" data-prop="stroke" /></label>
+                <label>Spess. <input type="number" step="0.5" min="0" data-prop="strokeWidth" class="short" /></label>
+              </div>
+              <div class="swatches" data-swatches="stroke"></div>
+              <div class="row">
+                <label>Tratteggio
+                  <select data-prop="dash">
+                    <option value="">Continuo</option>
+                    <option value="6 4">Tratteggio</option>
+                    <option value="2 3">Punteggiato</option>
+                    <option value="12 6">Trattino lungo</option>
+                    <option value="10 3 2 3">Punto e linea</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div data-for="text">
+              <div class="panel-sub">Testo</div>
+              <div class="row">
+                <select data-prop="fontFamily" title="Famiglia tipografica"></select>
+                <label>Corpo <input type="number" step="0.5" min="4" data-prop="fontSize" class="short" /> pt</label>
+              </div>
+              <div class="row text-actions">
                 <button class="icon toggle" data-toggle="bold" title="Grassetto (Ctrl+B)"><b>B</b></button>
                 <button class="icon toggle" data-toggle="italic" title="Corsivo (Ctrl+I)"><i>I</i></button>
                 <button class="icon toggle" data-toggle="underline" title="Sottolineato (Ctrl+U)"><u>U</u></button>
                 <button class="icon toggle" data-toggle="linethrough" title="Barrato"><s>S</s></button>
-                <span class="sep-v"></span>
-                <button class="icon toggle" data-align="left" title="Allinea a sinistra">⇤</button>
-                <button class="icon toggle" data-align="center" title="Centra">↔</button>
-                <button class="icon toggle" data-align="right" title="Allinea a destra">⇥</button>
+                <button class="icon toggle" data-align="left" title="Allinea a sinistra"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-align-left"/></svg></button>
+                <button class="icon toggle" data-align="center" title="Centra"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-align-center"/></svg></button>
+                <button class="icon toggle" data-align="right" title="Allinea a destra"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-align-right"/></svg></button>
+                <button class="icon toggle" data-align="justify" title="Giustifica"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-align-justify"/></svg></button>
               </div>
               <div class="row">
                 <label class="color">Colore <input type="color" data-prop="textColor" /></label>
                 <label>Interl. <input type="number" step="0.05" min="0.5" data-prop="lineHeight" class="short" /></label>
+                <label>Spaziatura <input type="number" step="5" data-prop="charSpacing" class="short" title="Spaziatura tra le lettere, in millesimi di em" /></label>
               </div>
+              <div class="swatches" data-swatches="textColor"></div>
             </div>
           </div>
 
           <div id="arrange" hidden>
-            <div class="panel-sub">Allinea alla pagina</div>
-            <div class="row">
-              <button class="icon" data-alignpage="left" title="Sinistra">⇤</button>
-              <button class="icon" data-alignpage="hcenter" title="Centro orizzontale">↔</button>
-              <button class="icon" data-alignpage="right" title="Destra">⇥</button>
-              <button class="icon" data-alignpage="top" title="Alto">⤒</button>
-              <button class="icon" data-alignpage="vcenter" title="Centro verticale">↕</button>
-              <button class="icon" data-alignpage="bottom" title="Basso">⤓</button>
+            <div class="panel-sub">Allineamento</div>
+            <label class="row align-reference">Riferimento
+              <select id="align-reference">
+                <option value="page">Pagina</option>
+                <option value="margins">Margini</option>
+                <option value="selection">Selezione</option>
+              </select>
+            </label>
+            <div class="row align-actions">
+              <button class="icon" data-alignpage="left" title="Sinistra"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page-left"/></svg></button>
+              <button class="icon" data-alignpage="hcenter" title="Centro orizzontale"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page-hcenter"/></svg></button>
+              <button class="icon" data-alignpage="right" title="Destra"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page-right"/></svg></button>
+              <button class="icon" data-alignpage="top" title="Alto"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page-top"/></svg></button>
+              <button class="icon" data-alignpage="vcenter" title="Centro verticale"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page-vcenter"/></svg></button>
+              <button class="icon" data-alignpage="bottom" title="Basso"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page-bottom"/></svg></button>
+            </div>
+            <div class="row distribute-actions" role="group" aria-label="Distribuzione a spazi uguali">
+              <button data-distribute="x" title="Spazi uguali in orizzontale (almeno 3 oggetti)" disabled>Spazi orizz.</button>
+              <button data-distribute="y" title="Spazi uguali in verticale (almeno 3 oggetti)" disabled>Spazi vert.</button>
             </div>
             <div class="panel-sub">Disposizione</div>
             <div class="row">
-              <button class="icon" id="z-front" title="Porta in primo piano (Ctrl+Shift+])">⤒</button>
-              <button class="icon" id="z-up" title="Porta avanti (Ctrl+])">↑</button>
-              <button class="icon" id="z-down" title="Porta indietro (Ctrl+[)">↓</button>
-              <button class="icon" id="z-back" title="Porta in fondo (Ctrl+Shift+[)">⤓</button>
+              <button class="icon" id="z-front" title="Porta in primo piano (Ctrl+Shift+])"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-front"/></svg></button>
+              <button class="icon" id="z-up" title="Porta avanti (Ctrl+])"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="icon" id="z-down" title="Porta indietro (Ctrl+[)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="icon" id="z-back" title="Porta in fondo (Ctrl+Shift+[)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-back"/></svg></button>
               <span class="sep-v"></span>
-              <button class="icon" id="dup" title="Duplica (Ctrl+D)">⧉</button>
-              <button class="icon danger" id="delete" title="Elimina (Canc)">🗑</button>
+              <button class="icon" id="dup" title="Duplica (Ctrl+D)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg></button>
+              <button class="icon danger" id="delete" title="Elimina (Canc)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg></button>
             </div>
           </div>
         </section>
@@ -152,13 +259,12 @@
           <div class="panel-title">Livelli</div>
           <ul id="layers"></ul>
         </section>
-
-        <div class="ad-slot ad-side" data-ad="editor-side" hidden></div>
       </aside>
     </div>
 
     <footer class="statusbar">
-      <span id="status">Pronto</span>
+      <span id="status" role="status">Caricamento…</span>
+      <span id="imported-info" hidden>PDF locale · nessun autosalvataggio</span>
       <span class="spacer"></span>
       <span id="pageinfo"></span>
       <span id="count">0 oggetti</span>
@@ -167,6 +273,8 @@
 
     <input type="file" id="file-image" accept="image/png,image/jpeg,image/webp,image/gif" hidden />
     <input type="file" id="file-json" accept="application/json,.json" hidden />
+    <input type="file" id="file-pdf" accept="application/pdf,.pdf" hidden />
+
 
   </body>
 </html>

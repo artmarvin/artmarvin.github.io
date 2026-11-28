@@ -1,0 +1,36 @@
+Font di pdfa-creator: origine, impronta sha256 e licenza.
+Tutti SIL Open Font License (OFL): incorporabili nei PDF e ridistribuibili.
+
+4644c81b86ec9caaa76b634889968ed3c4f4f52f054855933acc7c2b21e53b0f  SourceSans3-Regular.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-Regular.ttf>  sans/truetype  431196 byte
+9214b9d95e4231c609802815c2646c98174e2102d0d37f88978a7f8e71006e6a  SourceSans3-Bold.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-Bold.ttf>  sans/truetype  428176 byte
+192afd78f0f54a3c69eaf02d43f4d9a821e9d6110e41d3d25d61a7385cd580e4  SourceSans3-It.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-It.ttf>  sans/truetype  315812 byte
+7978291fc1bf314db887e0366853b33c5cf2e964c7b95cfb9ce403a6ec46a842  SourceSans3-BoldIt.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-BoldIt.ttf>  sans/truetype  318700 byte
+b47ebd72b5ce53b60f909033ff84d6fc12358cc147e2981f8c321ad3f36246b6  IBMPlexSans-Regular.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Regular.ttf>  sans/truetype  207768 byte
+22f59d358e8b9b9fb38ac6ee26a7ea7263ffa1c89a9056c101acff5add91f5d6  IBMPlexSans-Bold.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Bold.ttf>  sans/truetype  207396 byte
+fbcfd6c96fb6188d3d65498e6f8e9719c2a3c0c2932e09255b01bd6d7c78ca12  IBMPlexSans-Italic.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Italic.ttf>  sans/truetype  215392 byte
+701f8c2227fac11c2b010196b205307c30d7bd582b91a806461e7e963656cbe0  IBMPlexSans-BoldItalic.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-BoldItalic.ttf>  sans/truetype  215936 byte
+e5a4ee6a3d87bb9024796be390c6771e2a0eb1883dae25effaf57ca01668e24b  SourceSerif4-Regular.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-serif/release/TTF/SourceSerif4-Regular.ttf>  serif/truetype  261868 byte
+7cf4f4e1ad74f45058d5bc61716b82560442fbdcd9d3654d2dea96bf6c683d86  SourceSerif4-Bold.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-serif/release/TTF/SourceSerif4-Bold.ttf>  serif/truetype  271568 byte
+9d2950a8f1da66e21502c35d646a1d2148e79f9ea43fd2158cf02f5232e7f430  SourceSerif4-It.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-serif/release/TTF/SourceSerif4-It.ttf>  serif/truetype  187808 byte
+7b215b37f8873f5579f3f8d2ded3ca7c588e2f435cd996605ebfc5befe2cd5eb  SourceSerif4-BoldIt.ttf  <https://raw.githubusercontent.com/adobe-fonts/source-serif/release/TTF/SourceSerif4-BoldIt.ttf>  serif/truetype  191832 byte
+6c490ccd38e856c674e0d163f3f40742a75058b7b935998dbfbc1745ba54e474  IBMPlexSerif-Regular.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-serif/fonts/complete/ttf/IBMPlexSerif-Regular.ttf>  serif/truetype  217332 byte
+5fa66833dc80adb6252c793adb555716ec10833d2b1e5b0235b68c72cd69adf0  IBMPlexSerif-Bold.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-serif/fonts/complete/ttf/IBMPlexSerif-Bold.ttf>  serif/truetype  220924 byte
+d28aa63cf618439712d6b459c5649af1d6d789cb911994f2357f1ce44128f163  IBMPlexSerif-Italic.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-serif/fonts/complete/ttf/IBMPlexSerif-Italic.ttf>  serif/truetype  227404 byte
+e33c9d0a692bb26c9c1ece4a35fd2a351317f5a60009d0e9945ae30d0297bf42  IBMPlexSerif-BoldItalic.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-serif/fonts/complete/ttf/IBMPlexSerif-BoldItalic.ttf>  serif/truetype  229664 byte
+2028dc06d3c130b4761693481436a32a8e35ed500bf58c25c53de004106125b8  EBGaramond-Regular.ttf  <https://raw.githubusercontent.com/octaviopardo/EBGaramond12/master/fonts/ttf/EBGaramond-Regular.ttf>  serif/truetype  627304 byte
+0cfed122e51e3fd44ccedaef7637efed6d5bdc4ad89a6117d70241510309a186  EBGaramond-Bold.ttf  <https://raw.githubusercontent.com/octaviopardo/EBGaramond12/master/fonts/ttf/EBGaramond-Bold.ttf>  serif/truetype  687396 byte
+d4ad1d0a9390d26d6d3f176117a1d121441edb8c8632bfca52cfad084b9059cb  EBGaramond-Italic.ttf  <https://raw.githubusercontent.com/octaviopardo/EBGaramond12/master/fonts/ttf/EBGaramond-Italic.ttf>  serif/truetype  602136 byte
+3437cf76a720b01580218614e7f0ce9d66035a075c34a98394cec9a888cf38d6  EBGaramond-BoldItalic.ttf  <https://raw.githubusercontent.com/octaviopardo/EBGaramond12/master/fonts/ttf/EBGaramond-BoldItalic.ttf>  serif/truetype  631696 byte
+7c6fbddca4b700be918f5f6183d9bd4464fa427fe435f0b480d77fe2bb8c5a43  IBMPlexMono-Regular.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Regular.ttf>  mono/truetype  173052 byte
+74e5eedcfa4596497d34e19023cabdabd3a8c852b903007a5654a59591a72ffb  IBMPlexMono-Bold.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Bold.ttf>  mono/truetype  175096 byte
+a55368deb953f594ac18336a1029009ed820e2d9abbb57ad601f61e22bec072b  IBMPlexMono-Italic.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Italic.ttf>  mono/truetype  179756 byte
+c8b00068fd2fd69bbcf62059148623f09d19e9ada8bf9e8caf1aedd01347046a  IBMPlexMono-BoldItalic.ttf  <https://raw.githubusercontent.com/IBM/plex/master/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-BoldItalic.ttf>  mono/truetype  180256 byte
+e6fd0d7e91550b3ed2b735d4312474362c4716edc4fc0577a0f61ed782d5aed1  JetBrainsMono-Regular.ttf  <https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Regular.ttf>  mono/truetype  270224 byte
+d22c4f3821d725eb01210d278d95dfcfcaadc34699a06658d47c8a5cc5830ada  JetBrainsMono-Bold.ttf  <https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Bold.ttf>  mono/truetype  274096 byte
+6dc8e1322d4b2013b64e277bf66abc6748207c46a590471d4296876c2c235d0c  JetBrainsMono-Italic.ttf  <https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Italic.ttf>  mono/truetype  276084 byte
+cec9b489af5c98a94cb8d8d8708ef1640cca0f296b207de1f50b2dd95e967bdf  JetBrainsMono-BoldItalic.ttf  <https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-BoldItalic.ttf>  mono/truetype  279172 byte
+----------------------------------------------------------------  OFL-SourceSans3.txt  <https://raw.githubusercontent.com/adobe-fonts/source-sans/release/LICENSE.md>
+----------------------------------------------------------------  OFL-SourceSerif4.txt  <https://raw.githubusercontent.com/adobe-fonts/source-serif/release/LICENSE.md>
+----------------------------------------------------------------  OFL-EBGaramond.txt  <https://raw.githubusercontent.com/octaviopardo/EBGaramond12/master/OFL.txt>
+----------------------------------------------------------------  OFL-JetBrainsMono.txt  <https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/OFL.txt>
+----------------------------------------------------------------  OFL-IBMPlex.txt  <https://raw.githubusercontent.com/IBM/plex/master/LICENSE.txt>

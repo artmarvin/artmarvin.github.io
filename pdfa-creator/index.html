@@ -24,7 +24,8 @@
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
       }
     </script>
-    <script type="module" crossorigin src="./assets/ads-DU0uOVq-.js"></script>
+    <script type="module" crossorigin src="./assets/index-jB8hs6Q5.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
     <link rel="stylesheet" crossorigin href="./assets/site-3mwSAPdp.css">
   </head>
   <body>
@@ -48,7 +49,8 @@
             nessuna registrazione.
           </p>
           <p class="cta">
-            <a class="btn" href="./editor.html">Apri l'editor</a>
+            <a class="btn" href="./editor.html">Crea da zero</a>
+            <a class="btn" href="./editor.html#open-pdf">Compila un PDF</a>
             <span class="muted">Gratis, senza account. Funziona anche da telefono.</span>
           </p>
         </div>
@@ -131,13 +133,16 @@
         </details>
         <details>
           <summary>Dove viene salvato il lavoro?</summary>
-          <p>Il documento aperto si salva in automatico nella memoria del browser (localStorage) del tuo
-          dispositivo, così non lo perdi se chiudi la pagina. Per tenerlo al sicuro o spostarlo su un altro
-          computer usa «Salva»: scarichi un file di progetto che puoi riaprire con «Apri».</p>
+          <p>Nell'editor, i progetti creati da zero si salvano in automatico nella memoria del browser (localStorage) del tuo
+            dispositivo, così non lo perdi se chiudi la pagina. Per tenerlo al sicuro o spostarlo su un altro
+            computer usa «Salva»: scarichi un file di progetto che puoi riaprire con «Apri».
+            Nella modalità di compilazione i dati non vengono salvati automaticamente.</p>
         </details>
         <details>
-          <summary>Posso convertire un PDF che ho già in PDF/A?</summary>
-          <p>Non ancora: pdfa-creator crea documenti nuovi.</p>
+          <summary>Posso aggiungere testo a un PDF che ho già?</summary>
+          <p>Sì. Nel <a href="./editor.html#open-pdf">Creator</a> scegli «Apri PDF» e usa lo stesso strumento Testo
+            dei documenti nuovi. Scarichi una copia in PDF normale: l'originale non viene modificato. I PDF protetti o
+            firmati non sono supportati. L'esportazione PDF/A-2b è riservata ai progetti creati nell'editor.</p>
         </details>
         <details>
           <summary>Come verifico che il file sia un PDF/A valido?</summary>
